@@ -1,0 +1,15 @@
+{
+  "name": "web-slide-delivery",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal local exporter for the packaged standalone HTML",
+  "engines": {
+    "node": ">=20.10"
+  },
+  "dependencies": {
+    "playwright-core": "1.58.2",
+    "pptxgenjs": "4.0.1",
+    "jszip": "3.10.1"
+  }
+}

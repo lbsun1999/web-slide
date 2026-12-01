@@ -1,8 +1,9 @@
-# Web Slide 公开文档中心
+# Web Slide 文档中心
 
-本目录是新版 Web Slide 工作台的公开说明资料，不包含可编辑模板、运行脚本、工作台源码、项目数据或导出文件。
+本目录是新版 Web Slide 工作台（[`html2ppt-web-slide/`](../html2ppt-web-slide/README.md)）的配套使用说明与规范文档，所有操作流程、大纲映射、控件逻辑与导出说明均与当前已公开发布的通用示例底板适配。
 
-下载或克隆公开仓库后，可在本地打开 `html2ppt-web-slide-docs/index.html` 浏览图文导航；在 GitHub 上请直接使用下列 Markdown 文档。
+- 获取底板与运行脚本：前往 [`../html2ppt-web-slide/README.md`](../html2ppt-web-slide/README.md) 或直接下载 [html2ppt-web-slide.zip（v2.0.0）](https://github.com/lbsun1999/web-slide/releases/download/v2.0.0/html2ppt-web-slide.zip)
+- 本地浏览图文导航：打开 [`index.html`](index.html)
 
 | 文档 | 解决的问题 |
 | --- | --- |
@@ -15,8 +16,7 @@
 | [放映与备注](docs/放映与备注.md) | 全屏放映、演讲者视图和备注使用方式 |
 | [导出与排障](docs/导出与排障.md) | 本地服务、PDF/PPTX 导出和 Windows 常见问题 |
 | [模板扩展原则](docs/模板扩展原则.md) | 如何迁移学校、主题和素材而不破坏公共能力 |
-| [当前限制与人工审核](docs/当前限制与人工审核.md) | 测试版边界以及最终交付必须检查的项目 |
+| [当前限制与人工审核](docs/当前限制与人工审核.md) | 已知边界以及最终交付必须检查的项目 |
 | [后续功能规划](docs/后续功能规划.md) | AI 插图、模板库、内嵌 AI、Draw.io 和高级图表等研究方向 |
 
-> 公开仓库中的早期学校模板已停止功能维护。新版工作台正在私有仓库中测试；测试、合作或授权请联系 [byliao@xs.ustb.edu.cn](mailto:byliao@xs.ustb.edu.cn)。
-
+> 问题反馈、模板定制或合作联系：[byliao@xs.ustb.edu.cn](mailto:byliao@xs.ustb.edu.cn)。
